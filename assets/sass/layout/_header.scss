@@ -1,0 +1,131 @@
+@use "../abstract/varibels" as *;
+@use "../abstract/mixin" as *;
+
+header {
+  background: url(../../../assets/images/img/header-bg.png) no-repeat center top;
+
+  .header-wrapper {
+    display: flex;
+    flex-direction: column;
+    // gap: 61px;
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      &__menu {
+        display: none;
+      }
+
+      &__logo {
+        width: 100%;
+        max-width: 263px;
+        mix-blend-mode: Darken;
+
+        img {
+          width: 100%;
+        }
+      }
+
+      &__links {
+        display: flex;
+        gap: 48px;
+
+        &--item {
+          a {
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 100%;
+            color: $secondary-color;
+            &:hover {
+              color: #000;
+            }
+          }
+        }
+      }
+
+      &__call button {
+        display: flex;
+        gap: 6px;
+        align-items: center;
+        @include btn;
+      }
+    }
+    main {
+      position: relative;
+      padding: 60px 2px 120px 2px;
+
+      .main__info {
+        display: flex;
+        flex-direction: column;
+        width: 709px;
+        height: 595px;
+        padding: 30px 20px 20px 30px;
+        border-radius: 24px;
+        background: #ffffffa3;
+        border: 1px solid #ffffff;
+
+        h1 {
+          font-weight: 800;
+          font-size: 70px;
+          line-height: 90px;
+          text-transform: uppercase;
+          color: #282828;
+        }
+
+        &--items {
+          display: flex;
+          flex-direction: column;
+          gap: 8px;
+
+          li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            span {
+              font-weight: 600;
+              font-size: 26px;
+              line-height: 36px;
+              color: $primary-color;
+            }
+          }
+        }
+
+        &--links {
+          margin-top: 30px;
+          display: flex;
+          gap: 8px;
+
+          button {
+            @include btn;
+            cursor: pointer;
+          }
+
+          img {
+            width: 80px;
+            height: 80px;
+            padding: 10px;
+            opacity: 1;
+            border-radius: 8px;
+            border: 2px solid #ffffff33;
+            cursor: pointer;
+
+            img {
+              width: 100%;
+            }
+          }
+        }
+      }
+
+      .main-bg {
+        position: absolute;
+        top: -5px;
+        left: 90px;
+        max-width: 1803px;
+        width: 100%;
+      }
+    }
+  }
+}
